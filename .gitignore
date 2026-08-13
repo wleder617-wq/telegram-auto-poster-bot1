@@ -1,0 +1,6 @@
+bot_data.json
+bot.log
+bot.pid
+sessions/
+__pycache__/
+.env
